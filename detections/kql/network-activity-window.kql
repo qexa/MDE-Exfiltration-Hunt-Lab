@@ -1,0 +1,6 @@
+let VMName = "windows-target-1";
+let specificTime = datetime(2024-10-15T19:00:48.5615171Z);
+DeviceNetworkEvents
+| where Timestamp between ((specificTime - 2m) .. (specificTime + 2m))
+| where DeviceName == VMName
+| order by Timestamp desc

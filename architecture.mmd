@@ -1,0 +1,10 @@
+%% Mermaid diagram for README
+flowchart TD
+  A[User triggers lab activity on windows-target-1] --> B[MDE Sensor Collects Telemetry]
+  B --> C[DeviceProcessEvents]
+  B --> D[DeviceFileEvents]
+  B --> E[DeviceNetworkEvents]
+  C & D & E --> F[Correlation & Timeline]
+  F --> G[ATT&CK Mapping]
+  G --> H[Response]
+  H --> I[Improvements]
