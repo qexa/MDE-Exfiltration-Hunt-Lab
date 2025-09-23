@@ -1,7 +1,7 @@
 # Incident Report – PIP'd Employee Exfiltration
 
-**Analyst:** _Your Name_  
-**Date:** _YYYY-MM-DD_  
+**Analyst:** Alexander Curtis  
+**Date:** _2025-09-15_  
 **Device:** `windows-target-1`
 
 ## Executive Summary
